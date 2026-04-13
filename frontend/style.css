@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: #555;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d9e0ef;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+label {
+  min-width: 95px;
+}
+
+select,
+input[type="number"] {
+  padding: 6px 8px;
+  border: 1px solid #bcc7dd;
+  border-radius: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+th,
+td {
+  border: 1px solid #d7dfef;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #eef3ff;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 4px;
+  padding: 9px 12px;
+  background: #2f6ef3;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #245bd0;
+}
+
+#statusMessage {
+  margin-top: 10px;
+  color: #0a5;
+  font-weight: 600;
+}
+
+.hint {
+  color: #666;
+  font-size: 14px;
+}
+
+#graphCanvas {
+  width: 100%;
+  min-height: 350px;
+  border: 1px solid #d7dfef;
+  border-radius: 8px;
+  background: #fcfdff;
+}

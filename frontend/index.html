@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Navigation System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Navigation System</h1>
+    <p class="subtitle">Google Maps style mini project (Dijkstra only)</p>
+
+    <section class="card">
+      <h2>Select Route</h2>
+      <div class="row">
+        <label for="startSelect">Start:</label>
+        <select id="startSelect"></select>
+      </div>
+      <div class="row">
+        <label for="endSelect">Destination:</label>
+        <select id="endSelect"></select>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Road Weights</h2>
+      <table id="roadsTable">
+        <thead>
+          <tr>
+            <th>Road</th>
+            <th>Current Weight</th>
+            <th>New Weight</th>
+          </tr>
+        </thead>
+        <tbody id="roadsBody"></tbody>
+      </table>
+      <div class="button-row">
+        <button id="updateRoadsBtn">Update Roads</button>
+        <button id="findRouteBtn">Find Route</button>
+      </div>
+      <p id="statusMessage"></p>
+    </section>
+
+    <section class="card">
+      <h2>Result</h2>
+      <div id="resultBox">
+        <p>Shortest Path: <span id="pathText">-</span></p>
+        <p>Total Distance: <span id="distanceText">-</span></p>
+      </div>
+      <p class="hint">Run this UI through `server.js` so it can call the C++ backend.</p>
+    </section>
+
+    <section class="card">
+      <h2>Graph View</h2>
+      <svg id="graphCanvas" viewBox="0 0 820 420" aria-label="Road graph visualization"></svg>
+      <p class="hint">Blue line = road, red line = shortest path.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

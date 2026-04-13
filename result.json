@@ -1,0 +1,5 @@
+{
+  "found": true,
+  "shortest_path": ["College Gate", "Hostel", "Lab Block", "Bus Stop"],
+  "total_distance": 15
+}
